@@ -609,5 +609,9 @@ describe("pr-ci-comparison", () => {
                 })
             ).toEqual({ action: "ignored-repository" });
         });
+
+        test("temporary intentional failure for CI comparison test", () => {
+            expect(1).toBe(2);
+        });
     });
 });
