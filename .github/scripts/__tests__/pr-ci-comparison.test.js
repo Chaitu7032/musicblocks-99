@@ -1739,4 +1739,8 @@ describe("pr-ci-comparison (PR 1A manifest & diff)", () => {
             expect(body).not.toContain("CI passed");
         });
     });
+
+    it("temporary smoke failure for PR CI bot", () => {
+        expect(1).toBe(2);
+    });
 });
